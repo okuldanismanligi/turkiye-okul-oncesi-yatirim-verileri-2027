@@ -19,7 +19,7 @@ Bu depo, **Okul Danışmanlığı Hizmetleri (ODH) — Yusuf Yılmaz** tarafınd
 - **2027 Asgari Ücret:** Net `36.521,10 TL`, brüt `42.966,00 TL` (`+%30,08`).
 - **50 Kapasite / 8 Kişilik Örnek Anaokulu:** `2027` aylık personel maliyeti `~573.973 TL` (`2026` bazına göre aylık `+132.727 TL`, öğrenci başı `~2.655 TL`).
 - **KOSGEB Kapsamı:** `NACE 85.10` (okul öncesi eğitim) KOSGEB doğrudan kuruluş hibesi dışındadır.
-- **2025/9903 Teşvik Notu:** Bölgesel oran ve süreler il, ilçe (OSB/alt bölge) ve yatırım tutarına göre değişir; her proje için sabit garanti değildir.
+- **2025/9903 Teşvik Notu:** Bölgesel oran ve süreler il, ilçe (OSB/alt bölge) ve yatırım tutarına göre değişir; her proje için sabit garanti değildir. **2027 (`%27,83` YDO, `1 Ocak 2027`) Limitleri:** Asgari sabit yatırım `1.–2. Bölge` **`19.300.000 TL`** (`2026: 15.100.000 TL`), `3.–6. Bölge` **`9.600.000 TL`** (`2026: 7.500.000 TL`, kira hariç); Öncelikli Yatırımlar faiz/kâr payı desteği üst limiti **`38.500.000 TL`** (`%10` yatırım sınırı).
 - **MEB Erken Kayıt Yazısı (`16 Kasım 2026 / 175954722`):** `Ocak–Mayıs` `MEBBİS/e-Özel` ilanı yapılmadan tahmini zamlı rakamla ara sınıf kayıt yenilemesi yapılamaz (`5580 s.K. m.7/2`).
 
 ## İlgili Tam Rehberler
