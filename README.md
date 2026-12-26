@@ -3,6 +3,7 @@
 Bu depo, **Okul Danışmanlığı Hizmetleri (ODH) — Yusuf Yılmaz** tarafından derlenen **2027 yılı özel anaokulu ve kreş yatırımı açık veri setlerini, mevzuat karşılaştırma tablolarını ve örnek bordro projeksiyonlarını** içerir.
 
 🌐 **Canlı Veri Portalı (GitHub Pages):** https://okuldanismanligi.github.io/turkiye-okul-oncesi-yatirim-verileri-2027/  
+🧮 **İnteraktif Teşvik & SGK Hesaplayıcı:** [81 İl Anaokulu Teşvik ve 2027 SGK Hesaplayıcı](https://www.okuldanismanligi.com.tr/anaokulu-tesvik-ve-sgk-hesaplayici/)  
 🏛️ **Ana Kaynak & Rehberler:** [Okul Danışmanlığı Hizmetleri (okuldanismanligi.com.tr)](https://www.okuldanismanligi.com.tr/)
 
 ## Veri Setleri
