@@ -31,7 +31,11 @@ Bu depo, **Okul Danışmanlığı Hizmetleri (ODH) — Yusuf Yılmaz** tarafınd
 
 ## Kalıcı DOI Arşivi (Zenodo)
 
-*(Yayın sonrası DOI rozetleri ve bağlantıları buraya eklenecektir.)*
+| Kayıt | Tür | Kalıcı DOI & Bağlantı | Rozet |
+| :--- | :--- | :--- | :--- |
+| **2027 Personel Maliyeti, SGK & 81 İl 2025/9903 Veri Seti** | Dataset (PDF + 2 CSV) | [`10.5281/zenodo.25654233`](https://doi.org/10.5281/zenodo.25654233) · [Zenodo Kaydı](https://zenodo.org/records/25654233) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25654233.svg)](https://doi.org/10.5281/zenodo.25654233) |
+| **MEB 16 Kasım 2026 Erken Kayıt & RG 33120 Raporu** | Report (PDF) | [`10.5281/zenodo.25654367`](https://doi.org/10.5281/zenodo.25654367) · [Zenodo Kaydı](https://zenodo.org/records/25654367) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25654367.svg)](https://doi.org/10.5281/zenodo.25654367) |
+| **7 Modüllü Kurulum, Teknik ve Mevzuat Kontrol Listesi Paketi** | Technical Note (7 PDF) | [`10.5281/zenodo.25654374`](https://doi.org/10.5281/zenodo.25654374) · [Zenodo Kaydı](https://zenodo.org/records/25654374) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25654374.svg)](https://doi.org/10.5281/zenodo.25654374) |
 
 ## Lisans ve Atıf
 

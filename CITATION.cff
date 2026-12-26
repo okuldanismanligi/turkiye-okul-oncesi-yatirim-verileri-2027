@@ -7,9 +7,20 @@ authors:
     affiliation: "Okul Danışmanlığı Hizmetleri (ODH)"
 date-released: 2026-12-26
 version: "1.0.0"
+doi: "10.5281/zenodo.25654233"
 license: CC-BY-4.0
 url: "https://www.okuldanismanligi.com.tr/"
 repository-code: "https://github.com/okuldanismanligi/turkiye-okul-oncesi-yatirim-verileri-2027"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25654233"
+    description: "2027 Personel Maliyeti, SGK Teşvikleri ve 81 İl 2025/9903 Veri Seti"
+  - type: doi
+    value: "10.5281/zenodo.25654367"
+    description: "MEB 16 Kasım 2026 Erken Kayıt Yazısı ve RG 33120 Karşılaştırma Raporu"
+  - type: doi
+    value: "10.5281/zenodo.25654374"
+    description: "7 Modüllü Teknik, Mevzuat ve Finansal Kontrol Listesi Paketi"
 keywords:
   - "özel anaokulu"
   - "kreş açma şartları"
