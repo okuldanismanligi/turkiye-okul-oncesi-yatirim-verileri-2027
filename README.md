@@ -1,0 +1,38 @@
+# Türkiye 2027 Özel Anaokulu ve Kreş Yatırım Verileri (Açık Veri Deposu)
+
+Bu depo, **Okul Danışmanlığı Hizmetleri (ODH) — Yusuf Yılmaz** tarafından derlenen **2027 yılı özel anaokulu ve kreş yatırımı açık veri setlerini, mevzuat karşılaştırma tablolarını ve örnek bordro projeksiyonlarını** içerir.
+
+🌐 **Canlı Veri Portalı (GitHub Pages):** https://okuldanismanligi.github.io/turkiye-okul-oncesi-yatirim-verileri-2027/  
+🏛️ **Ana Kaynak & Rehberler:** [Okul Danışmanlığı Hizmetleri (okuldanismanligi.com.tr)](https://www.okuldanismanligi.com.tr/)
+
+## Veri Setleri
+
+| Dosya | Açıklama | Kaynak Sayfa |
+| :--- | :--- | :--- |
+| [`data/81-il-2025-9903-tesvik-tablosu.csv`](data/81-il-2025-9903-tesvik-tablosu.csv) / [`.json`](data/81-il-2025-9903-tesvik-tablosu.json) | 30 Mayıs 2025 RG 32915 (`2025/9903` EK-2) uyarınca **81 ilin teşvik bölgesi ve 0–12 yıl SGK işveren destek süreleri** (`Çanakkale Bozcaada/Gökçeada 5. Bölge` şerhiyle) | [Anaokulu Devlet Teşvikleri](https://www.okuldanismanligi.com.tr/anaokulu-devlet-tesvikleri/) |
+| [`data/2027-anaokulu-bordro-sgk-modeli.csv`](data/2027-anaokulu-bordro-sgk-modeli.csv) / [`.json`](data/2027-anaokulu-bordro-sgk-modeli.json) | `50` kapasiteli / `8` kişilik anaokulu `2027` aylık maaş, `2 puan` SGK ve `6111` tasarruf modeli (`573.973 TL/ay`, `+132.727 TL` fark) | [2027 Asgari Ücretin Anaokullarına Etkisi](https://www.okuldanismanligi.com.tr/2027-asgari-ucretin-anaokullarina-etkisi/) |
+| [`data/meb-ve-rg33120-mevzuat-ozeti.md`](data/meb-ve-rg33120-mevzuat-ozeti.md) | MEB Özel Anaokulu (`24–68 ay`, `1,5 m²`, `m.53–54`) ve ASHB (`RG 33120`, `0–24 / 25–66 ay`, `2 m²`) karşılaştırma özeti | [MEB Erken Kayıt Yazısı 2027](https://www.okuldanismanligi.com.tr/meb-erken-kayit-yazisi-2027-anaokulu-ucret-kurallari/) |
+
+## Özet Bulgular (Aralık 2026)
+
+- **2027 Asgari Ücret:** Net `36.521,10 TL`, brüt `42.966,00 TL` (`+%30,08`).
+- **50 Kapasite / 8 Kişilik Örnek Anaokulu:** `2027` aylık personel maliyeti `~573.973 TL` (`2026` bazına göre aylık `+132.727 TL`, öğrenci başı `~2.655 TL`).
+- **KOSGEB Kapsamı:** `NACE 85.10` (okul öncesi eğitim) KOSGEB doğrudan kuruluş hibesi dışındadır.
+- **2025/9903 Teşvik Notu:** Bölgesel oran ve süreler il, ilçe (OSB/alt bölge) ve yatırım tutarına göre değişir; her proje için sabit garanti değildir.
+- **MEB Erken Kayıt Yazısı (`16 Kasım 2026 / 175954722`):** `Ocak–Mayıs` `MEBBİS/e-Özel` ilanı yapılmadan tahmini zamlı rakamla ara sınıf kayıt yenilemesi yapılamaz (`5580 s.K. m.7/2`).
+
+## İlgili Tam Rehberler
+
+- [Anaokulu Açma Maliyeti 2027 Rehberi](https://www.okuldanismanligi.com.tr/anaokulu-acma-maliyeti/)
+- [Anaokulu Açmak İçin Bina Şartları](https://www.okuldanismanligi.com.tr/anaokulu-acmak-icin-bina-sartlari/)
+- [Kreş Açma Şartları Nelerdir? (RG 33120)](https://www.okuldanismanligi.com.tr/kres-acma-sartlari-nelerdir/)
+- [Kreş ve Anaokulu Arasındaki Farklar](https://www.okuldanismanligi.com.tr/kres-ve-anaokulu-arasindaki-farklar/)
+- [Danışmanlık ve Ön Değerlendirme Randevusu](https://www.okuldanismanligi.com.tr/randevu/)
+
+## Kalıcı DOI Arşivi (Zenodo)
+
+*(Yayın sonrası DOI rozetleri ve bağlantıları buraya eklenecektir.)*
+
+## Lisans ve Atıf
+
+Veriler **`CC-BY-4.0`** lisansı ile paylaşılmaktadır. Kaynak gösteriminde *"Okul Danışmanlığı Hizmetleri (ODH) — https://www.okuldanismanligi.com.tr/"* atfı yeterlidir.

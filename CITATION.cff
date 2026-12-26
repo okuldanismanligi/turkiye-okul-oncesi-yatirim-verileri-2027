@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Bu veri setini veya kontrol listelerini kaynak gösterirseniz aşağıdaki atfı kullanabilirsiniz."
+title: "Türkiye 2027 Özel Anaokulu ve Kreş Yatırım Verileri"
+authors:
+  - family-names: "Yılmaz"
+    given-names: "Yusuf"
+    affiliation: "Okul Danışmanlığı Hizmetleri (ODH)"
+date-released: 2026-12-26
+version: "1.0.0"
+license: CC-BY-4.0
+url: "https://www.okuldanismanligi.com.tr/"
+repository-code: "https://github.com/okuldanismanligi/turkiye-okul-oncesi-yatirim-verileri-2027"
+keywords:
+  - "özel anaokulu"
+  - "kreş açma şartları"
+  - "2025/9903 yatırım teşvik"
+  - "2027 asgari ücret"
+  - "RG 33120"
+  - "MEB"

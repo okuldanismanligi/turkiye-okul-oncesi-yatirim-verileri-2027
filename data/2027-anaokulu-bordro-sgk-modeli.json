@@ -1,0 +1,64 @@
+{
+  "ozet": {
+    "kapasite_ogrenci": 50,
+    "toplam_personel": 8,
+    "aylik_2027_toplam_tl": 573973,
+    "aylik_2026_tahmini_tl": 441246,
+    "aylik_fark_tl": 132727,
+    "yillik_fark_tl": 1592724,
+    "ogrenci_basi_aylik_fark_tl": 2655,
+    "asgari_net_2027_tl": 36521.1,
+    "asgari_brut_2027_tl": 42966.0,
+    "asgari_artis_yuzde": 30.08,
+    "sgk_isveren_orani_2puan_yuzde": 21.75,
+    "yeniden_degerleme_orani_2027_yuzde": 27.83,
+    "gvk_23_16_kres_istisnasi_aylik_tl": 21483,
+    "not": "Yaklaşık örnek bordro projeksiyonudur; çalışanın vergi dilimi, medeni durumu, 2.270 TL asgari ücret desteği ve 6111 şartlarına göre değişir."
+  },
+  "kadro": [
+    {
+      "pozisyon": "Kurum Müdürü (Standart)",
+      "adet": 1,
+      "net_maas_tl": 65000,
+      "brut_maas_tl": 85319,
+      "isveren_sgk_2puan_tl": 18557,
+      "kisi_basi_maliyet_tl": 103876,
+      "toplam_maliyet_tl": 103876,
+      "tesvik_6111_sonrasi_tl": 87026,
+      "aylik_6111_tasarrufu_tl": 16851
+    },
+    {
+      "pozisyon": "Öğretmen (Ortalama Örnek)",
+      "adet": 5,
+      "net_maas_tl": 48000,
+      "brut_maas_tl": 60037,
+      "isveren_sgk_2puan_tl": 13058,
+      "kisi_basi_maliyet_tl": 73095,
+      "toplam_maliyet_tl": 365475,
+      "tesvik_6111_sonrasi_tl": 61238,
+      "aylik_6111_tasarrufu_tl": 59285
+    },
+    {
+      "pozisyon": "Aşçı (Asgari Ücret)",
+      "adet": 1,
+      "net_maas_tl": 36521,
+      "brut_maas_tl": 42966,
+      "isveren_sgk_2puan_tl": 9345,
+      "kisi_basi_maliyet_tl": 52311,
+      "toplam_maliyet_tl": 52311,
+      "tesvik_6111_sonrasi_tl": 43825,
+      "aylik_6111_tasarrufu_tl": 8486
+    },
+    {
+      "pozisyon": "Temizlik Personeli (Asgari Ücret)",
+      "adet": 1,
+      "net_maas_tl": 36521,
+      "brut_maas_tl": 42966,
+      "isveren_sgk_2puan_tl": 9345,
+      "kisi_basi_maliyet_tl": 52311,
+      "toplam_maliyet_tl": 52311,
+      "tesvik_6111_sonrasi_tl": 43825,
+      "aylik_6111_tasarrufu_tl": 8486
+    }
+  ]
+}
