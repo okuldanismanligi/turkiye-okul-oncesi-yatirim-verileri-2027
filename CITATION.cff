@@ -5,6 +5,7 @@ authors:
   - family-names: "Yılmaz"
     given-names: "Yusuf"
     affiliation: "Okul Danışmanlığı Hizmetleri (ODH)"
+    orcid: "https://orcid.org/0009-0005-8895-7337"
 date-released: 2026-12-26
 version: "1.0.0"
 doi: "10.5281/zenodo.25654233"

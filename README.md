@@ -4,7 +4,8 @@ Bu depo, **Okul Danışmanlığı Hizmetleri (ODH) — Yusuf Yılmaz** tarafınd
 
 🌐 **Canlı Veri Portalı (GitHub Pages):** https://okuldanismanligi.github.io/turkiye-okul-oncesi-yatirim-verileri-2027/  
 🧮 **İnteraktif Teşvik & SGK Hesaplayıcı:** [81 İl Anaokulu Teşvik ve 2027 SGK Hesaplayıcı](https://www.okuldanismanligi.com.tr/anaokulu-tesvik-ve-sgk-hesaplayici/)  
-🏛️ **Ana Kaynak & Rehberler:** [Okul Danışmanlığı Hizmetleri (okuldanismanligi.com.tr)](https://www.okuldanismanligi.com.tr/)
+🏛️ **Ana Kaynak & Rehberler:** [Okul Danışmanlığı Hizmetleri (okuldanismanligi.com.tr)](https://www.okuldanismanligi.com.tr/)  
+🆔 **Araştırmacı Kimliği (ORCID):** [0009-0005-8895-7337](https://orcid.org/0009-0005-8895-7337)
 
 ## Veri Setleri
 
