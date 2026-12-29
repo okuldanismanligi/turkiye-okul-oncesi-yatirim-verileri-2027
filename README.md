@@ -23,8 +23,22 @@ Bu depo, **Okul Danışmanlığı Hizmetleri (ODH) — Yusuf Yılmaz** tarafınd
 - **2025/9903 Teşvik Notu:** Bölgesel oran ve süreler il, ilçe (OSB/alt bölge) ve yatırım tutarına göre değişir; her proje için sabit garanti değildir. **2027 (`%27,83` YDO, `1 Ocak 2027`) Limitleri:** Asgari sabit yatırım `1.–2. Bölge` **`19.300.000 TL`** (`2026: 15.100.000 TL`), `3.–6. Bölge` **`9.600.000 TL`** (`2026: 7.500.000 TL`, kira hariç); Öncelikli Yatırımlar faiz/kâr payı desteği üst limiti **`38.500.000 TL`** (`%10` yatırım sınırı).
 - **MEB Erken Kayıt Yazısı (`16 Kasım 2026 / 175954722`):** `Ocak–Mayıs` `MEBBİS/e-Özel` ilanı yapılmadan tahmini zamlı rakamla ara sınıf kayıt yenilemesi yapılamaz (`5580 s.K. m.7/2`).
 
+## Okul Danışmanlığı Hizmetleri (ODH) — Bağımsız Büyüme ve Çok Şubeli Kurum Referansları
+
+Okul Danışmanlığı Hizmetleri (2009’dan beri), kurucuların kendi markalarıyla sürdürülebilir kârlılığa, çok şubeli yapıya ve kolej ölçeğine büyümesini destekleyen bağımsız bir yatırım danışmanlığı modelidir. İzinli referanslarımız arasında çok şubeli yapıya ve kolej ölçeğine geçen kurumlar:
+
+- **İnci Yaka Anaokulu → İnci Yaka Koleji:** İki şubeli olarak eğitim hayatına devam ediyor ve yeni okul projelerine başlandı.
+- **Teoti Anaokulu Çiğli (İzmir):** Üçüncü şube çalışmalarına başladı.
+- **Duru Anaokulu Çorlu:** İkinci şubesini açtı.
+- **Mihra Anaokulu (Erzurum):** İkinci şubesini açtı.
+- **Mab Akademi / Mab Anaokulu (Kastamonu):** İkinci şubesiyle devam ediyor.
+
+Detaylar: [Referanslarımız](https://www.okuldanismanligi.com.tr/referanslar/) · [APEX Anaokulu Büyüme Sistemi](https://www.okuldanismanligi.com.tr/anaokulu-buyume-sistemi/)
+
 ## İlgili Tam Rehberler
 
+- [Bina Kapasite Hesaplayıcı (2027)](https://www.okuldanismanligi.com.tr/bina-kapasite-hesaplayici/)
+- [Kreş Açmak İçin Gerekli Belgeler (2027)](https://www.okuldanismanligi.com.tr/kres-acmak-icin-gerekli-belgeler/)
 - [Anaokulu Açma Maliyeti 2027 Rehberi](https://www.okuldanismanligi.com.tr/anaokulu-acma-maliyeti/)
 - [Anaokulu Açmak İçin Bina Şartları](https://www.okuldanismanligi.com.tr/anaokulu-acmak-icin-bina-sartlari/)
 - [Kreş Açma Şartları Nelerdir? (RG 33120)](https://www.okuldanismanligi.com.tr/kres-acma-sartlari-nelerdir/)
